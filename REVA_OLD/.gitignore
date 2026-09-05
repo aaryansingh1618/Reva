@@ -1,0 +1,42 @@
+# ── Python ────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ── Virtual Environments ─────────────────────
+.venv/
+venv/
+env/
+
+# ── uv ────────────────────────────────────────
+uv.lock
+
+# ── IDE ───────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── Environment ──────────────────────────────
+.env
+
+# ── Reva Data (runtime generated) ────────────
+data/
+*.db
+*.sqlite
+
+# ── OS ────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Testing ──────────────────────────────────
+.pytest_cache/
+htmlcov/
+.coverage
