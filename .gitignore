@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Environment and secrets — never commit these
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Local data and logs
+*.log
+*.db
+*.sqlite3
+data/
+recordings/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
