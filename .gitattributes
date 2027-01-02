@@ -1,0 +1,15 @@
+* text=auto eol=lf
+*.md text diff=markdown
+*.py text
+*.json text
+*.yml text
+*.yaml text
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.mp3 binary
+*.wav binary
+*.mp4 binary
